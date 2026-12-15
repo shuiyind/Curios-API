@@ -15,7 +15,7 @@ permissions:
   contents: read
 
 env:
-  JAVA_VERSION: "21"
+  JAVA_VERSION: "25"
   DISTRIBUTION: temurin
   GRADLE_OPTS: "-Xmx3g -Xms1g"
 
